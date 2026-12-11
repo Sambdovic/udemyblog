@@ -1,0 +1,25 @@
+{
+  "name": "udemyblog",
+  "version": "1.0.0",
+  "description": "Blog Project Capstone ",
+  "homepage": "https://github.com/Sambdovic/udemyblog#readme",
+  "bugs": {
+    "url": "https://github.com/Sambdovic/udemyblog/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sambdovic/udemyblog.git"
+  },
+  "license": "ISC",
+  "author": "Amidou Ba",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "body-parser": "^2.4.0",
+    "ejs": "^7.0.2",
+    "express": "^5.3.0"
+  }
+}
