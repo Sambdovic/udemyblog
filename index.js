@@ -24,8 +24,10 @@ app.use(bodyParser.urlencoded({ extended: true }));
 app.get("/", (req, res) => {
 
 
-  res.send("<h1>Hello world. Blog </h1>");
-  
+//   res.send("<h1>Hello world. Blog </h1>");
+
+    res.render("index.ejs");
+    console.log("Index.ejs was called");
 });
 
 app.post("/submit", (req, res) => {
